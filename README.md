@@ -2,9 +2,7 @@
 
 Building **[Eureka Systems](https://eurekasystems.ai)** — learning-capable systems from the model to the edge.
 
-## 🧱 Why Eureka Systems
-
-Business spend on AI tokens went up sixfold between January 2025 and April 2026 while the price of a token fell by half (Ramp). Smarter models and longer-thinking agents make that arithmetic worse, not better. Every wrong turn costs more than the last one did.
+Sign-up for our closed beta --> <a href="af.eurekasystems.ai">
 
 ## 🔧 Upstream
 
