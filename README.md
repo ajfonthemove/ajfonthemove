@@ -2,7 +2,7 @@
 
 Building **[Eureka Systems](https://eurekasystems.ai)** — learning-capable systems from the model to the edge.
 
-Sign-up for our closed beta --> <a href="af.eurekasystems.ai">
+Sign-up for our closed beta --> <a href="https://af.eurekasystems.ai">
 
 ## 🔧 Upstream
 
